@@ -1,22 +1,31 @@
 plugins {
     id("com.android.application")
-    id("org.jetbrains.kotlin.android")
-    id("kotlin-kapt")
+    base
+}
+
+val appApplicationId = "com.yoesuv.switchtheme"
+val appVersionName = "1.0.4"
+
+base {
+    archivesName = "$appApplicationId-v$appVersionName"
 }
 
 android {
-    namespace = "com.yoesuv.switchtheme"
-    compileSdk = 36
+    namespace = appApplicationId
+    compileSdk {
+        version = release(36) {
+            minorApiLevel = 1
+        }
+    }
 
     defaultConfig {
-        applicationId = "com.yoesuv.switchtheme"
+        applicationId = appApplicationId
         minSdk = 24
         targetSdk = 36
         versionCode = 1
-        versionName = "1.0.3"
+        versionName = appVersionName
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
-        setProperty("archivesBaseName", "$applicationId-v$versionCode($versionName)")
     }
 
     buildTypes {
@@ -29,9 +38,6 @@ android {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
     }
-    kotlinOptions {
-        jvmTarget = "17"
-    }
     buildFeatures {
         dataBinding = true
         buildConfig = true
@@ -39,6 +45,7 @@ android {
 }
 
 dependencies {
+    implementation(libs.androidx.activity.ktx)
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.appcompat)
     implementation(libs.material)
