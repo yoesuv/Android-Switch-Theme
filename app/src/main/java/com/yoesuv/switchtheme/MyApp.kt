@@ -3,8 +3,7 @@ package com.yoesuv.switchtheme
 import android.app.Application
 import com.yoesuv.switchtheme.utils.PreferencesHelper
 
-class MyApp: Application() {
-
+class MyApp : Application() {
     companion object {
         var prefHelper: PreferencesHelper? = null
     }
@@ -13,5 +12,4 @@ class MyApp: Application() {
         super.onCreate()
         prefHelper = PreferencesHelper(this)
     }
-
 }

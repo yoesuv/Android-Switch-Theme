@@ -15,7 +15,6 @@ import com.yoesuv.switchtheme.utils.insetsPadding
 const val IS_DARK = "isDarkTheme"
 
 class MainActivity : AppCompatActivity() {
-
     private lateinit var binding: ActivityMainBinding
 
     private var dialogExit: AlertDialog? = null
@@ -67,16 +66,16 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun setupButton() {
-        val dialogBuilder = MaterialAlertDialogBuilder(this, R.style.DialogTheme)
-            .setTitle(getString(R.string.exit).uppercase())
-            .setMessage(R.string.exit_message)
-            .setPositiveButton(android.R.string.ok) { _, _ ->
-                dialogExit?.dismiss()
-                finish()
-            }
-            .setNegativeButton(android.R.string.cancel) { _, _ ->
-                dialogExit?.dismiss()
-            }
+        val dialogBuilder =
+            MaterialAlertDialogBuilder(this, R.style.DialogTheme)
+                .setTitle(getString(R.string.exit).uppercase())
+                .setMessage(R.string.exit_message)
+                .setPositiveButton(android.R.string.ok) { _, _ ->
+                    dialogExit?.dismiss()
+                    finish()
+                }.setNegativeButton(android.R.string.cancel) { _, _ ->
+                    dialogExit?.dismiss()
+                }
         dialogExit = dialogBuilder.create()
         binding.btnExit.setOnClickListener {
             dialogExit?.show()
@@ -94,5 +93,4 @@ class MainActivity : AppCompatActivity() {
         val color = ContextCompat.getColor(this, R.color.primary)
         insetsPadding(binding.corMain, top = true, color = color)
     }
-
 }
