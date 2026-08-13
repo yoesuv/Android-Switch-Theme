@@ -1,12 +1,8 @@
 package com.yoesuv.switchtheme.utils
 
-import android.os.Build
 import android.view.View
-import androidx.annotation.ColorInt
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
-
-fun isVanillaIceCreamAndUp(): Boolean = Build.VERSION.SDK_INT >= Build.VERSION_CODES.VANILLA_ICE_CREAM
 
 fun insetsPadding(
     view: View,
@@ -14,7 +10,6 @@ fun insetsPadding(
     top: Boolean = false,
     right: Boolean = false,
     bottom: Boolean = false,
-    @ColorInt color: Int? = null,
 ) {
     ViewCompat.setOnApplyWindowInsetsListener(view) { v, windowInset ->
         val inset = windowInset.getInsets(WindowInsetsCompat.Type.systemBars())
@@ -22,11 +17,8 @@ fun insetsPadding(
             if (left) inset.left else v.paddingLeft,
             if (top) inset.top else v.paddingTop,
             if (right) inset.right else v.paddingRight,
-            if (bottom) inset.bottom + 32 else v.paddingBottom,
+            if (bottom) inset.bottom else v.paddingBottom,
         )
-        color?.let {
-            v.setBackgroundColor(it)
-        }
         windowInset
     }
 }

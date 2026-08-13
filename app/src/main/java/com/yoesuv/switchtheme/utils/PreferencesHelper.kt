@@ -6,7 +6,7 @@ import androidx.core.content.edit
 class PreferencesHelper(
     context: Context,
 ) {
-    private val prefHelper = context.getSharedPreferences("pref_app", Context.MODE_PRIVATE)
+    private val prefHelper = context.applicationContext.getSharedPreferences("pref_app", Context.MODE_PRIVATE)
 
     fun setBoolean(
         key: String,
