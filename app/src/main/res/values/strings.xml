@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">Switch Theme</string>
-    <string name="information_theme">This application use Light/Dark theme</string>
+    <string name="information_theme">This application uses light/dark themes.</string>
     <string name="exit">Exit</string>
     <string name="dark_mode">Dark Mode</string>
-    <string name="exit_message">Exit from Application?</string>
+    <string name="exit_message">Exit application?</string>
 </resources>

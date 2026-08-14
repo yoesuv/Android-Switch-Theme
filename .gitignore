@@ -8,9 +8,13 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 /.idea/appInsightsSettings.xml
+.idea/markdown.xml
+.idea/deploymentTargetSelector.xml
 .DS_Store
 /build
 /captures
 .externalNativeBuild
 .cxx
 local.properties
+
+.commandcode

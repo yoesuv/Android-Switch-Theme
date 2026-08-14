@@ -1,10 +1,10 @@
 ## Android Switch Light/Dark Theme ##
 
-Basic android app for switch theme.
+A Kotlin Android app that switches between light and dark themes at runtime using `AppCompatDelegate`, persisting the choice via `SharedPreferences`.
 
 #### Screenshot ####
-| ![](https://images2.imgbox.com/2b/1e/CT8axXv7_o.png) | ![](https://images2.imgbox.com/46/76/u2nDGo1O_o.png) | ![](https://images2.imgbox.com/d9/dc/xmm0kKP0_o.png) | ![](https://i.imgur.com/6UWV2pG.png) |
-| :---: | :---: | :---: | :---: |
+| ![](https://i.imgur.com/juPgGvs.jpeg) | ![](https://i.imgur.com/x6v34Q3.jpeg) | ![](https://i.imgur.com/MfJnHBg.jpeg) | ![](https://i.imgur.com/UZvJBfT.jpeg) |
+|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|:-------------------------------------:|
 
 #### References ###
 - [Developer Android](https://developer.android.com/develop/ui/views/theming/darktheme)
